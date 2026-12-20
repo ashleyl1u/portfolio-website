@@ -55,7 +55,7 @@ button{
 
 #header-container .section-right{
   display: flex;
-  width: 400px;
+  width: 520px;
   justify-content: space-between;
   
 }
@@ -223,6 +223,72 @@ button{
 }
 
 
+#experience-container{
+  background-color: var(--colour-blue);
+  padding: 100px 100px 0;
+  width: 100%;
+  color: white;
+  box-sizing: border-box;
+}
+
+#experience-list{
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#experience-list .card{
+  background-color: #202D3B;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+#experience-list .card-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 12px;
+}
+
+#experience-list h2{
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#experience-list h3{
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(220, 220, 220);
+}
+
+#experience-list h4{
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#experience-list ul{
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#experience-list li{
+  font-size: 14px;
+}
+
+#experience-list .tags{
+  margin-top: 14px;
+  font-size: 12px;
+  color: rgb(200, 210, 225);
+}
+
+
 #tech-skills-container{
   background-color: var(--colour-blue);
   padding: 100px 100px;
@@ -245,14 +311,15 @@ button{
 
 #tech-skills-container #tech-cards-container{
   display: grid;
-  grid-template-columns: repeat(auto-fit, 300px);
+  grid-template-columns: repeat(auto-fit, 285px);
   gap: 10px;
   justify-content: center;
 }
 
 #tech-cards-container .card{
   
-  height: 250px;
+  min-height: 250px;
+  box-sizing: border-box;
   background-color: #202D3B;
   padding: 18px 18px;
   border-radius: 12px;
@@ -291,9 +358,10 @@ button{
 }
 
 
-#tech-cards-container .two-list{
-  display: flex;
-  gap: 50px;
+#tech-cards-container .grid-list{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10px;
 }
 
 #projects-container{
@@ -313,7 +381,7 @@ button{
 
 
 
-#projects-card-container {
+#projects-container .projects-card-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, 300px);
   gap: 50px;
@@ -321,10 +389,11 @@ button{
 }
 
 
-#projects-card-container .card{
+#projects-container .projects-card-container .card{
   background: white;
   color: black;
-  height: 350px;
+  min-height: 350px;
+  gap: 18px;
   border-radius: 12px;
   box-sizing: border-box;
   padding: 18px;
@@ -336,7 +405,7 @@ button{
 
 
 
-#projects-card-container img{
+#projects-container .projects-card-container img{
   width: 265px;
   height: 150px;
   border-radius: 12px;
@@ -347,7 +416,7 @@ button{
 
 
 
-#projects-card-container h2{
+#projects-container .projects-card-container h2{
   font-size: 20px;
   font-weight: bold;
   margin-top: 12px;
@@ -355,24 +424,98 @@ button{
   
 }
 
-#projects-card-container h3{
+#projects-container .projects-card-container h3{
   font-size: 14px;
   font-weight: 400;
   color: rgb(60, 60, 60);
 
 }
 
-#projects-card-container button{
-  border-style: none;
+#projects-container .projects-card-container .btn{
   padding: 8px 24px;
   border-radius: 12px;
   background-color: #202D3B;
   color: white;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+#projects-container .projects-card-container p{
+  font-size: 13px;
+  margin-top: 10px;
+  color: rgb(40, 40, 40);
+}
+
+#projects-container #featured-projects-container{
+  grid-template-columns: repeat(auto-fit, 400px);
+}
+
+#projects-container #featured-projects-container .img-placeholder{
+  width: 100%;
+  height: 180px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #394c62, #202D3B);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#projects-container #featured-projects-container .img-placeholder span{
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+#sandbox-header{
+  margin: 100px 0 40px;
+  text-align: center;
+}
+
+#sandbox-header h2{
+  font-size: 24px;
+  font-weight: 600;
+}
+
+#sandbox-header p{
+  font-size: 14px;
+  color: rgb(220, 220, 220);
+}
+
+#projects-container #sandbox-container{
+  grid-template-columns: repeat(auto-fit, 240px);
+  gap: 30px;
+}
+
+#projects-container #sandbox-container .card{
+  min-height: 0;
+  padding: 14px;
+}
+
+#projects-container #sandbox-container img{
+  width: 100%;
+  height: 120px;
+  box-sizing: border-box;
+  object-fit: cover;
+}
+
+#projects-container #sandbox-container h2{
+  font-size: 16px;
+}
+
+#projects-container #sandbox-container h3{
+  font-size: 12px;
+}
+
+#projects-container #sandbox-container .btn{
+  padding: 6px 18px;
+  font-size: 12px;
 }
 
 
 
-#projects-card-container .button-container{
+#projects-container .projects-card-container .button-container{
   display: flex;
   align-items: center;
   justify-content: end;
@@ -404,6 +547,16 @@ button{
   display: flex;
   align-items: center;
   gap: 12px;
+  color: white;
+  text-decoration: none;
+}
+
+#contact-container .box:hover h2{
+  text-decoration: underline;
+}
+
+#contact-container .box img[src*="linkedin"]{
+  filter: brightness(0) invert(1);
 }
 
 #contact-container img{
@@ -646,6 +799,10 @@ button{
     padding: 50px 30px;
   }
 
+  #experience-container{
+    padding: 50px 30px 0;
+  }
+
   #footer-container{
     padding: 30px 30px;
   }
@@ -683,6 +840,23 @@ button{
 
   #about-container, #tech-skills-container, #projects-container, #contact-container{
     padding: 50px 20px;
+  }
+
+  #experience-container{
+    padding: 50px 20px 0;
+  }
+
+  #header-container .section-right a{
+    font-size: 12px;
+  }
+
+  #header-container .section-right{
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  #projects-container #featured-projects-container{
+    grid-template-columns: 1fr;
   }
 
 

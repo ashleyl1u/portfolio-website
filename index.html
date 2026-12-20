@@ -23,6 +23,7 @@
     <nav class="section-right">
       <a href="#home-container" class="active">Home</a>
       <a href="#about-container">About</a>
+      <a href="#experience-container">Experience</a>
       <a href="#tech-skills-container">Skills</a>
       <a href="#projects-container">Projects</a>
       <a href="#contact-container">Contact</a>
@@ -36,13 +37,13 @@
       <h2>Hi! I'm</h2>
       <h1>Ashley Liu</h1>
       <h3>Computer Science & Co-op Student</h3>
-    
+
       <a href="#contact-container"><button >Contact Me</button></a>
-      
+
     </div>
 
     <div class="section-right">
-      <img src="./images/avatar.jpg" alt="" id="home-avatar-img">
+      <img src="./images/avatar.jpg" alt="Illustrated avatar of Ashley" id="home-avatar-img">
     </div>
   </section>
 
@@ -55,14 +56,16 @@
 
     <div class="about-info">
       <div class="section-left">
-        <img src="./images/about-me-avatar.jpg" alt="">
+        <img src="./images/about-me-avatar.jpg" alt="Photo of Ashley">
       </div>
 
       <div class="section-right">
         <div class="section-top">
-          <p>HI! My name's Ashley. I'm a second-year Computer Science student at Toronto Metropolitan University, 
-            aspiring to become a software developer. I'm passionate about building innovative solutions, expanding 
-            my knowledge, and collaborating with my peers and professionals. 
+          <p>Hi! My name's Ashley. I'm a fourth-year Computer Science Co-op student at Toronto Metropolitan University,
+            graduating in 2028. Through co-op terms at Enercare and the Ontario Public Service, I've shipped production
+            features with React, NestJS and Azure, fixed accessibility bugs, and supported users directly. I love building
+            full-stack apps that solve real problems, like a spending analyzer for my own finances and a shop management
+            tool for a local mechanic.
           </p>
         </div>
 
@@ -75,18 +78,20 @@
                 <li>
                   <h3>School: Toronto Metropolitan University</h3>
                 </li>
-  
                 <li>
-                  <h3>Degree: Computer Science + Co-op Program</h3>
+                  <h3>Degree: BSc Computer Science (Co-op, Honours)</h3>
                 </li>
                 <li>
-                  <h3>GPA: 4.21/4.33</h3>
+                  <h3>CGPA: 4.23/4.33</h3>
+                </li>
+                <li>
+                  <h3>Expected Graduation: 2028</h3>
                 </li>
               </ul>
             </div>
-            
+
           </div>
-    
+
           <div id="awards-container" class="card">
             <h2>Awards</h2>
 
@@ -95,173 +100,157 @@
                 <li>
                   <h3>Entrance Scholarship (90%+)</h3>
                 </li>
-  
                 <li>
-                  <h3>Dean's List (2023-2023)</h3>
+                  <h3>Dean's List x2</h3>
                 </li>
                 <li>
                   <h3>Renewable Scholarship (90%+)</h3>
                 </li>
               </ul>
             </div>
-            
-            
+
           </div>
-          
-          
+
         </div>
       </div>
     </div>
   </section>
 
+
+  <section id="experience-container">
+    <div class="header">
+      <h1>Experience</h1>
+    </div>
+
+    <div id="experience-list">
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Software Engineer Co-op</h2>
+            <h3>Enercare</h3>
+          </div>
+          <h4>May 2026 - Aug 2026</h4>
+        </div>
+        <ul>
+          <li>Shipped production features for a customer retention platform used by 150+ call-centre agents, building React/TanStack frontends and NestJS microservices.</li>
+          <li>Built event-driven workflows with Azure Service Bus and API Management to keep distributed services in sync in real time.</li>
+          <li>Triaged and fixed production incidents and cross-service bugs across DEV, SIT, UAT and PROD.</li>
+        </ul>
+        <p class="tags">React | TanStack | NestJS | TypeScript | Azure | Azure DevOps</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Developer</h2>
+            <h3>Ministry of Public and Business Service Delivery and Procurement</h3>
+          </div>
+          <h4>Jan 2026 - May 2026</h4>
+        </div>
+        <ul>
+          <li>Fixed AODA accessibility and front-end bugs in the Ontario Public Service application "Forte", improving screen-reader support and keyboard navigation.</li>
+          <li>Ran QA test cases and tracked defects in Azure DevOps throughout the development cycle.</li>
+          <li>Worked in Agile sprints with developers, business analysts and QA to refine requirements and ship releases.</li>
+        </ul>
+        <p class="tags">React | TypeScript | JavaScript | SCSS | Azure DevOps</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Technical IT Assistant</h2>
+            <h3>Ministry of Public and Business Service Delivery and Procurement</h3>
+          </div>
+          <h4>Sept 2025 - Jan 2026</h4>
+        </div>
+        <ul>
+          <li>Provided on-site and remote tech support for ministry executives across Windows, Microsoft Office, iOS and Android.</li>
+          <li>Helped build a Power BI dashboard that brings executive user profiles and device details into one view.</li>
+        </ul>
+        <p class="tags">Power BI | Windows | Microsoft Office</p>
+      </div>
+
+    </div>
+  </section>
+
+
   <section id="tech-skills-container">
     <div class="header">
       <h1>Technical Skills</h1>
     </div>
-   
+
 
     <div id="tech-cards-container">
       <div class="card">
         <h2>Languages</h2>
-        <div class="two-list" >
-          <ul class="no-point">
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Java</h3>
-                <h4>4 years</h4>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Python</h3>
-                <h4>1 years</h4>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>HTML</h3>
-                <h4>1 years</h4>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>CSS</h3>
-                <h4>1 years</h4>
-              </div>
-              
-            </li>
-          </ul>
-
-          <ul class="no-point">
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>JavaScript</h3>
-                <h4>1 years</h4>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Lisp</h3>
-                <h4>few months</h4>
-              </div>
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>C</h3>
-                <h4>few months</h4>
-              </div>
-              
-            </li>
-          </ul>
-        </div>
-        
+        <ul class="no-point grid-list">
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>JavaScript</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>TypeScript</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Python</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Java</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>SQL</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>HTML/CSS</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>SCSS</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>C#</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>C++</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>C</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Bash</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>PowerShell</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>R</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Lisp</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Prolog</h3></li>
+        </ul>
       </div>
 
 
       <div class="card">
         <h2>Technologies & Tools</h2>
-        <div class="list" >
-          <ul class="no-point">
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>VSCode</h3>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Eclipse</h3>
-              </div>
-              
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Emacs</h3>
-              </div>
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>Git</h3>
-              </div>
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <div>
-                <h3>GitHub</h3>
-              </div>
-            </li>
-          </ul>
-        </div>
+        <ul class="no-point grid-list">
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Git</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>GitHub</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>VS Code</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Linux</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Docker</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>PostgreSQL</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>npm</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Vite</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Azure</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Azure DevOps</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Power BI</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Excel</h3></li>
+        </ul>
       </div>
 
       <div class="card">
         <h2>Frameworks & Libraries</h2>
-        <div class="list" >
-          <ul class="no-point">
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <h3>um... come back in a few months...</h3>
-            </li>
-          </ul>
-        </div>
+        <ul class="no-point grid-list">
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>React</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>TanStack</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>NestJS</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>FastAPI</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Spring Boot</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Tailwind</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Supabase</h3></li>
+        </ul>
       </div>
 
 
       <div class="card">
         <h2>Relevant Coursework</h2>
-        <div>
-          <ul>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <h3>Computer Science I/II (Python & Java)</h3></li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <h3>Object-Oriented Programming</h3>
-            </li>
-            <li>
-              <img src="./images/cards-heart-outline.svg" alt="">
-              <h3> Data Structures & Algorithms</h3>
-            </li>
-          </ul>
-        </div>
+        <ul class="no-point">
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Object-Oriented Programming</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Data Structures & Algorithms</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Intro to Software Engineering</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Probability and Statistics</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Operating Systems I</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Database Systems</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Computer Security</h3></li>
+          <li><img src="./images/cards-heart-outline.svg" alt=""><h3>Artificial Intelligence</h3></li>
+        </ul>
       </div>
     </div>
-    </section>
+  </section>
 
 
   <section id="projects-container">
@@ -269,126 +258,131 @@
       <h1>My Projects</h1>
     </div>
 
-    <div id="projects-card-container">
-
+    <div id="featured-projects-container" class="projects-card-container">
 
       <div class="card">
         <div class="section-top">
-          <img src="./images/weather-app-ss.png" alt="">
+          <div class="img-placeholder" role="img" aria-label="Screenshot coming soon">
+            <span>Spendlens</span>
+          </div>
 
-          <h2>Weather App</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
+          <h2>Spendlens</h2>
+          <h3>Python | FastAPI | PostgreSQL | React | TypeScript | Gemini API</h3>
+          <p>A full-stack spending analyzer. It imports bank CSVs, sorts transactions into categories with keyword rules
+            and Gemini (98.8% accuracy on 166 labelled merchants), and answers spending questions in plain English.
+            Backed by 300+ tests in GitHub Actions CI.</p>
         </div>
 
         <div class="section-bottom">
-          
-
           <div class="button-container">
-            <button>Repo Link</button>
-            <button>Live Demo</button>
+            <a class="btn" href="https://github.com/ashleyl1u/spendlens" target="_blank" rel="noopener">Repo Link</a>
           </div>
         </div>
       </div>
 
       <div class="card">
         <div class="section-top">
-          <img src="./images/to-do-list-ss.png" alt="">
+          <div class="img-placeholder" role="img" aria-label="Screenshot coming soon">
+            <span>Garage Dad</span>
+          </div>
 
-          <h2>To-do List</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
+          <h2>Garage Dad</h2>
+          <h3>TypeScript | React | Tailwind | Supabase | PostgreSQL</h3>
+          <p>A mobile-friendly shop app for an independent mechanic that brings customers, vehicles, job tickets and parts
+            into one place. It improved the mechanic's workflow efficiency by 30%, and row-level security keeps shop
+            records private.</p>
         </div>
 
         <div class="section-bottom">
-          
-
           <div class="button-container">
-            <button onclick="window.open('https://github.com/ashleyl1u/to-do-list', '_blank')">Repo Link</button>
-            <button onclick="window.open('https://ashleyl1u.github.io/to-do-list/', '_blank')">Live Demo</button>
+            <a class="btn" href="https://github.com/ashleyl1u/garage-dad" target="_blank" rel="noopener">Repo Link</a>
           </div>
         </div>
       </div>
-
-
-      <div class="card">
-        <div class="section-top">
-          <img src="./images/icecream-web-ss.png" alt="">
-
-          <h2>IceCream Website</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
-        </div>
-
-        <div class="section-bottom">
-          
-
-          <div class="button-container">
-            <button onclick="window.open('https://github.com/ashleyl1u/resturant-page?tab=readme-ov-file', '_blank')">Repo Link</button>
-            <button onclick="window.open('https://ashleyl1u.github.io/resturant-page/', '_blank')">Live Demo</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="section-top">
-          <img src="./images/sign-up-form-ss.png" alt="">
-    
-          <h2>Sign-up Form</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
-        </div>
-
-        <div class="section-bottom">
-
-          <div class="button-container">
-            <button onclick="window.open('https://github.com/ashleyl1u/sign-up-form', '_blank')">Repo Link</button>
-            <button onclick="window.open('https://ashleyl1u.github.io/sign-up-form/', '_blank')">Live Demo</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="section-top">
-          <img src="./images/tic-tac-toe-ss.png" alt="">
-
-          <h2>Tic-Tac-Toe</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
-        </div>
-
-        <div class="section-bottom">
-          
-
-          <div class="button-container">
-            <button onclick="window.open('https://github.com/ashleyl1u/tic-tac-toe?tab=readme-ov-file', '_blank')">Repo Link</button>
-            <button onclick="window.open('https://ashleyl1u.github.io/tic-tac-toe/', '_blank')">Live Demo</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="section-top">
-          <img src="./images/paint-ss.png" alt="">
-
-          <h2>Paint!</h2>
-          <h3>HTML | CSS | JavaScript</h3>
-          <p></p>
-        </div>
-
-        <div class="section-bottom">
-          
-
-          <div class="button-container">
-            <button onclick="window.open('https://github.com/ashleyl1u/paint', '_blank')">Repo Link</button>
-            <button onclick="window.open('https://ashleyl1u.github.io/paint/', '_blank')">Live Demo</button>
-          </div>
-        </div>
-      </div>
-
 
     </div>
 
+
+    <div id="sandbox-header">
+      <h2>Sandbox</h2>
+      <p>Small, fun projects from when I was first learning web development.</p>
+    </div>
+
+    <div id="sandbox-container" class="projects-card-container">
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/weather-app-ss.png" alt="Screenshot of the Weather App">
+          <h2>Weather App</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/weather-app" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/weather-app/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/to-do-list-ss.png" alt="Screenshot of the To-do List">
+          <h2>To-do List</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/to-do-list" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/to-do-list/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/icecream-web-ss.png" alt="Screenshot of the IceCream Website">
+          <h2>IceCream Website</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/resturant-page" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/resturant-page/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/sign-up-form-ss.png" alt="Screenshot of the Sign-up Form">
+          <h2>Sign-up Form</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/sign-up-form" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/sign-up-form/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/tic-tac-toe-ss.png" alt="Screenshot of Tic-Tac-Toe">
+          <h2>Tic-Tac-Toe</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/tic-tac-toe" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/tic-tac-toe/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-top">
+          <img src="./images/paint-ss.png" alt="Screenshot of Paint!">
+          <h2>Paint!</h2>
+          <h3>HTML | CSS | JavaScript</h3>
+        </div>
+        <div class="button-container">
+          <a class="btn" href="https://github.com/ashleyl1u/paint" target="_blank" rel="noopener">Repo</a>
+          <a class="btn" href="https://ashleyl1u.github.io/paint/" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </div>
+
+    </div>
 
   </section>
 
@@ -400,21 +394,21 @@
 
     <div class="info-container">
       <div class="section-left">
-        <div class="box">
+        <a class="box" href="mailto:ying4.liu@torontomu.ca">
           <img src="./images/email-heart-outline.svg" alt="">
           <h2>ying4.liu@torontomu.ca</h2>
-        </div>
-        <div class="box">
-          <img src="./images/phone.svg" alt="">
-          <h2>(+1) 647-615-8655</h2>
-        </div>
+        </a>
+        <a class="box" href="https://www.linkedin.com/in/ashleyl1u/" target="_blank" rel="noopener">
+          <img src="./images/icons8-linkedin.svg" alt="">
+          <h2>linkedin.com/in/ashleyl1u</h2>
+        </a>
       </div>
 
       <div class="section-right">
         <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="4f4c979a-a281-474b-b396-ccb471c0d818">
           <input type="text" name="name" placeholder="Full Name" required>
-          <input type="text" name="email" placeholder="Email" required>
+          <input type="email" name="email" placeholder="Email" required>
           <textarea name="message" placeholder="Write your message here!" rows="10"></textarea>
           <button>Send</button>
         </form>
@@ -427,22 +421,23 @@
   <div id="footer-container">
     <div class="contact-links-container">
       <button onclick="window.open('https://github.com/ashleyl1u', '_blank')">
-        <img src="./images/github-mark.svg" alt="">
+        <img src="./images/github-mark.svg" alt="GitHub">
       </button>
       <button onclick="window.open('https://www.linkedin.com/in/ashleyl1u/', '_blank')">
-        <img src="./images/icons8-linkedin.svg" alt="">
+        <img src="./images/icons8-linkedin.svg" alt="LinkedIn">
       </button>
     </div>
 
     <nav class="page-links-container">
       <a href="#home-container">Home</a>
       <a href="#about-container">About</a>
+      <a href="#experience-container">Experience</a>
       <a href="#tech-skills-container">Skills</a>
       <a href="#projects-container">Projects</a>
       <a href="#contact-container">Contact</a>
     </nav>
     <div>
-      <p>Copyright © 2024 Ashley Liu | All Rights Reserved</p>
+      <p>Copyright © 2026 Ashley Liu | All Rights Reserved</p>
     </div>
   </div>
   <script src="./main.js"></script>
